@@ -1,0 +1,221 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #14213d;
+  background:
+    radial-gradient(circle at top left, rgba(244, 162, 97, 0.2), transparent 30%),
+    linear-gradient(180deg, #f8fbff 0%, #eef3f8 100%);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+a {
+  color: #0f5cc0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+code {
+  font-family: Consolas, monospace;
+}
+
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.hero {
+  padding: 32px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #14325c 0%, #1f5b8f 100%);
+  color: #fffdf7;
+  box-shadow: 0 24px 60px rgba(20, 50, 92, 0.15);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  opacity: 0.78;
+}
+
+.hero h1 {
+  margin: 0;
+  max-width: 720px;
+  font-size: clamp(2rem, 4vw, 3.6rem);
+  line-height: 1.05;
+}
+
+.hero-copy {
+  max-width: 720px;
+  margin: 12px 0 0;
+  color: rgba(255, 253, 247, 0.86);
+}
+
+.tab-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.tab,
+.primary-button,
+.secondary-button {
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 18px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.tab {
+  background: rgba(20, 50, 92, 0.08);
+  color: #14325c;
+}
+
+.tab.active,
+.primary-button {
+  background: #ef7d32;
+  color: white;
+  box-shadow: 0 12px 30px rgba(239, 125, 50, 0.28);
+}
+
+.secondary-button {
+  background: white;
+  color: #14325c;
+  border: 1px solid rgba(20, 50, 92, 0.14);
+}
+
+.content-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 24px 60px rgba(20, 50, 92, 0.08);
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.section-header,
+.button-row,
+.action-cell {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.section-header {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.section-copy {
+  margin-top: 4px;
+  color: #4e5f79;
+}
+
+.form-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.form-grid label,
+.filter-inline {
+  display: grid;
+  gap: 8px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(20, 50, 92, 0.14);
+  background: white;
+}
+
+.map-frame {
+  width: 100%;
+  min-height: 420px;
+  border: 0;
+  border-radius: 20px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 14px 12px;
+  border-bottom: 1px solid rgba(20, 50, 92, 0.08);
+  vertical-align: top;
+}
+
+th {
+  color: #34527b;
+  font-size: 0.9rem;
+}
+
+.empty-state,
+.error-banner,
+.admin-card {
+  padding: 18px;
+  border-radius: 18px;
+}
+
+.empty-state,
+.admin-card {
+  background: rgba(20, 50, 92, 0.05);
+}
+
+.error-banner {
+  background: rgba(190, 36, 0, 0.1);
+  color: #8b1e00;
+}
+
+.link-button {
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    padding: 16px;
+  }
+
+  .page-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .content-card {
+    padding: 18px;
+  }
+}
